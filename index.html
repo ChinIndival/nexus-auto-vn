@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Nexus linh kiện ô tô</title>
+<meta name="claude:search" content="Bản demo tương tác của hệ thống quản lý sản xuất (MES/ERP) cho nhà máy linh kiện ô tô, giao diện tiếng Việt. Người dùng xem tổng quan nhà máy, đơn hàng, bung BOM và phát chỉ thị, tạo lịch sản xuất dạng Gantt có tăng ca, ghi thực tích trên tablet xưởng, theo dõi tồn kho, mua hàng, xuất hàng và chất lượng. Số liệu là dữ liệu mẫu.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside>
+  <a class="brand" href="#tong-quan"><b>Nexus</b><span>Linh kiện ô tô</span></a>
+  <nav id="nav" aria-label="Phân hệ"></nav>
+  <p class="plant">Nhà máy mẫu, Hưng Yên. <br>Toàn bộ khách hàng, nhà cung cấp và số liệu là dữ liệu minh họa.</p>
+</aside>
+<div class="main">
+  <header>
+    <div class="clock"><b id="clock"></b><span id="today"></span></div>
+    <div class="tools">
+      <button id="tick" type="button">Chạy tiếp 30 phút</button>
+      <button id="reset" type="button" class="ghost">Khôi phục dữ liệu mẫu</button>
+    </div>
+  </header>
+  <main id="view" tabindex="-1"></main>
+</div>
+<dialog id="dlg"></dialog>
+<div id="tip" role="tooltip" hidden></div>
+<div id="toast" role="status"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script src="core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
